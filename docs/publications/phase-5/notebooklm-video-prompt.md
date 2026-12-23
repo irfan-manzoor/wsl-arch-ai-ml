@@ -1,0 +1,3 @@
+# Phase 5 — NotebookLM video prompt
+
+Create a concise technical explainer based only on this Phase 5 project record. Explain the architecture: VS Code is installed on Windows; Microsoft Remote - WSL connects it to the `ArchLinux` WSL2 distribution; the remote workspace is `/home/viki`; the integrated terminal runs as `viki`. Include verified versions: VS Code 1.149.1 x64 and Remote - WSL 1.104.7, and the confirmed kernel string. Do not claim language runtimes, AI extensions, debugging, GPU/CUDA, benchmarks, or performance improvements were configured. Present this as a documented setup milestone.
